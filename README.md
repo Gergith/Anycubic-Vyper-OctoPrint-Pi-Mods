@@ -10,7 +10,7 @@ OctoPrint:
 I wanted it to control the light. So I set it up to send "M355 S1", which turns on the printer, when I connect to it via USB. Also when it starts a print. I've also made it turn off the light when it disconnects on purpose.
 I also wanted to add the buttons into the Control page.
 Edited config.yaml to include:
-"
+```YAML
 controls:
 - children:
   - commands:
@@ -23,5 +23,3 @@ controls:
     name: Light Off
   layout: horizontal
   name: Vyper Light
-"
-
